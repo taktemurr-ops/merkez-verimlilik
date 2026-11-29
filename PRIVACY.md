@@ -1,6 +1,6 @@
 # Gizlilik Politikası · Privacy Policy — Verimlilik / Productivity
 
-_Son güncelleme / Last updated: 2026-11-26_
+_Son güncelleme / Last updated: 2026-11-29_
 
 ## Türkçe
 - Uygulamalar internet olmadan çalışır. Notlar, görevler, kayıtlar, çizimler, belgeler ve ayarlar yalnızca **cihazınızda** saklanır; sunucumuz yoktur.
@@ -50,7 +50,33 @@ _Son güncelleme / Last updated: 2026-11-26_
 - **Focus Lock (Android):** "Usage access" is requested to tell whether the apps you picked come to the foreground, and "Display over other apps" for the reminder screen; both are used only during a focus session, usage data is not stored and never leaves the device. On iOS and web only the timer works (the system does not allow blocking other apps).
 - **Resume Builder:** Your details stay on the device; the PDF is created on the device. For some scripts (Chinese, Japanese, Korean, Hindi, Thai, etc.) a font is downloaded once from Google Fonts on first use; no resume content is sent with that download.
 
-İletişim / Contact: (yayıncı e-posta adresi / publisher e-mail)
+İletişim / Contact: uygulama içi Geri bildirim formu (Ayarlar › Geri bildirim gönder) / in-app Feedback form (Settings › Send feedback)
+
+## Geri bildirim formu / Feedback form
+
+### Türkçe
+- Ayarlar › Geri bildirim gönder ile gönderilen: tür (hata / öneri / şikâyet), başlık, açıklama; isteğe bağlı e-posta adresin (yalnızca sana yanıt verebilmek için); isteğe bağlı ekran görüntüsü; onay kutusu açıksa uygulama sürümü, platform, mağaza, ekran boyutu ve dil ayarı (gönderilecek bilgi formda gösterilir).
+- Mesaj rastgele bir anonim Firebase kimliğiyle Google Firebase'e (Cloud Firestore) yazılır ve geliştiriciye e-postayla iletilir; e-posta verdiysen yanıt bu adrese gelir. Ekran görüntüsü iletildikten sonra sunucudan silinir; kayıt en geç 90 gün sonra silinir. Çevrimdışıyken mesaj cihazda bekler. Forma şifre ya da kart numarası yazma.
+
+### English
+- Sent via Settings › Send feedback: type (bug / suggestion / complaint), title, description; optionally your e-mail address (only so we can reply); optionally a screenshot; if the checkbox is on, app version, platform, store, screen size and language setting (the form shows exactly what is sent).
+- The message is written to Google Firebase (Cloud Firestore) under a random anonymous Firebase ID and forwarded to the developer by e-mail; if you gave an e-mail address, the reply goes to it. The screenshot is deleted from the server once forwarded; the record is deleted after at most 90 days. While offline the message waits on the device. Do not enter passwords or card numbers.
+
+## Sunucu denetimi ve satın alma doğrulama / Server checks and purchase verification
+
+### Türkçe
+- Satın alma doğrulaması: makbuz (satın alma jetonu ya da işlem kimliği, ürün, uygulama paket adı; Amazon Appstore'da Amazon kullanıcı kimliği) ilgili mağazanın (Google Play, App Store, AppGallery, Galaxy Store, Amazon Appstore) sunucusuna sorulur ve anonim bir hesap kimliğiyle saklanır. İade ya da geri ödeme olursa o satın almanın sağladığı hak geri alınır. Ödeme bilgileri bize ulaşmaz.
+
+### English
+- Purchase verification: the receipt (purchase token or transaction ID, product, app package name; on Amazon Appstore the Amazon user ID) is checked with the store's server (Google Play, App Store, AppGallery, Galaxy Store, Amazon Appstore) and stored under an anonymous account ID. If a purchase is refunded or charged back, what it unlocked is taken back. We never receive payment details.
+
+## Yalnız bu cihazda modu / Device only mode
+
+### Türkçe
+- **Yalnız bu cihazda modu:** Ayarlar'daki bu anahtar açıkken çevrimiçi özellikler (çevrimiçi oyun, bulut kaydı, telefon değişimi, skor tabloları, aile paylaşımı), sunucu skor denetimi, kullanım ölçümü ve çökme raporları kapanır; bu özellikler için cihazdan veri gönderilmez. Bu sırada yazdığınız geri bildirim cihazda bekler ve ancak modu kapatınca gönderilir. Satın alma yaptığınızda makbuz doğrulaması yine yapılır. Reklamlar bu moddan etkilenmez; reklam tercihleriniz Ayarlar › Reklam ayarları'ndan yönetilir.
+
+### English
+- **Device only mode:** While this switch in Settings is on, online features (online play, cloud save, phone transfer, leaderboards, family sharing), server score checks, usage measurement and crash reports are turned off, and no data is sent from the device for them. Feedback you write meanwhile waits on the device and is sent only after you turn the mode off. If you make a purchase, the receipt is still verified. Ads are not affected by this mode; manage ad choices in Settings › Ad settings.
 
 ## Diğer Android mağazaları / Other Android stores
 
