@@ -13,12 +13,12 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   # Uygulamaların ortak motoru
   verimlilik_motoru:
     git:
       url: https://github.com/taktemurr-ops/verimlilik-motoru
-      ref: 686a5b4450c87e32035279d55e141efd3e10b5f8
+      ref: 3d8731d220210f465c9d2cf78d46684642d736d4
   # Merkezdeki uygulamalar (her biri kendi deposunda)
   uyg_not_defteri:
     git:
@@ -181,11 +181,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   verimlilik_motoru:
     git:
       url: https://github.com/taktemurr-ops/verimlilik-motoru
-      ref: 686a5b4450c87e32035279d55e141efd3e10b5f8
+      ref: 3d8731d220210f465c9d2cf78d46684642d736d4
 
 dev_dependencies:
   flutter_test:
