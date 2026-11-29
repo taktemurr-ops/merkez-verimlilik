@@ -1,7 +1,7 @@
-36 apps sencillas y sin conexión para notas, tareas, tiempo y documentos.
+37 apps sencillas y sin conexión para notas, tareas, tiempo y documentos.
 
 • Notas y escritura: Bloc de notas, Cuaderno de dibujo, Mapa mental, Herramientas de texto, Agenda y diario, Historial del portapapeles
-• Tareas y hábitos: Lista de tareas, Seguimiento de hábitos, Lista de control y compras, Recordatorios, Tablero Kanban, Agenda de deberes, Objetivos y OKR
+• Tareas y hábitos: Lista de tareas, Seguimiento de hábitos, Lista de control y compras, Recordatorios, Tablero Kanban, Agenda de deberes, Objetivos y OKR, Tablero familiar
 • Tiempo y planificación: Temporizador de enfoque, Control de tiempo, Horario de clases, Planificador de turnos, Temporizador de presentación y teleprompter, Cronograma de proyecto, Bloqueo de concentración
 • Documentos y escaneo: Escáner de documentos, Visor de PDF, Escáner de tarjetas de visita, Imagen a texto, Firmar y rellenar PDF, Creador de currículum
 • Voz e idiomas: Grabadora de voz, Traductor sin conexión, Notas de voz a texto

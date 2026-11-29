@@ -1,7 +1,7 @@
-36 ứng dụng ngoại tuyến gọn nhẹ cho ghi chú, công việc, thời gian và tài liệu.
+37 ứng dụng ngoại tuyến gọn nhẹ cho ghi chú, công việc, thời gian và tài liệu.
 
 • Ghi chú & viết: Sổ ghi chú, Sổ phác thảo, Sơ đồ tư duy, Công cụ văn bản, Lịch & nhật ký, Lịch sử bộ nhớ tạm
-• Việc & thói quen: Danh sách việc cần làm, Theo dõi thói quen, Danh sách kiểm & mua sắm, Lời nhắc, Bảng Kanban, Kế hoạch bài tập, Mục tiêu & OKR
+• Việc & thói quen: Danh sách việc cần làm, Theo dõi thói quen, Danh sách kiểm & mua sắm, Lời nhắc, Bảng Kanban, Kế hoạch bài tập, Mục tiêu & OKR, Bảng gia đình
 • Thời gian & kế hoạch: Hẹn giờ tập trung, Theo dõi thời gian, Thời khóa biểu, Lịch ca làm, Hẹn giờ thuyết trình & máy nhắc chữ, Tiến độ dự án, Khóa tập trung
 • Tài liệu & quét: Quét tài liệu, Xem PDF, Quét danh thiếp, Ảnh sang văn bản, Ký và điền PDF, Tạo CV
 • Giọng nói & ngôn ngữ: Máy ghi âm, Dịch ngoại tuyến, Ghi chú giọng nói thành chữ

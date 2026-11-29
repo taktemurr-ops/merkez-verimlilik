@@ -1,7 +1,7 @@
-Verimlilik not almak, işleri takip etmek ve belgelerle uğraşmak için 36 uygulamayı bir arada sunar: not defteri ve zihin haritası, yapılacaklar ve kanban panosu, odak zamanlayıcı ve vardiya planı, belge tarayıcı, PDF imzalama ve görselden metin, ses kaydedici ve çevrimdışı çeviri, şifre kasası ve doğrulama kodları. İnternet olmadan çalışır.
+Verimlilik not almak, işleri takip etmek ve belgelerle uğraşmak için 37 uygulamayı bir arada sunar: not defteri ve zihin haritası, yapılacaklar ve kanban panosu, odak zamanlayıcı ve vardiya planı, belge tarayıcı, PDF imzalama ve görselden metin, ses kaydedici ve çevrimdışı çeviri, şifre kasası ve doğrulama kodları. İnternet olmadan çalışır.
 
 • Not ve Yazı: Not Defteri, Çizim Defteri, Zihin Haritası, Metin Araçları, Ajanda ve Günlük, Pano Geçmişi
-• Görev ve Alışkanlık: Yapılacaklar Listesi, Alışkanlık Takibi, Kontrol ve Alışveriş Listesi, Hatırlatıcı, Kanban Panosu, Ödev Takibi, Hedef ve OKR Takibi
+• Görev ve Alışkanlık: Yapılacaklar Listesi, Alışkanlık Takibi, Kontrol ve Alışveriş Listesi, Hatırlatıcı, Kanban Panosu, Ödev Takibi, Hedef ve OKR Takibi, Aile Panosu
 • Zaman ve Planlama: Odak Zamanlayıcı, Zaman Takibi, Ders Programı, Vardiya Planlayıcı, Sunum Zamanlayıcı ve Teleprompter, Proje Zaman Çizelgesi, Odak Kilidi
 • Belge ve Tarama: Belge Tarayıcı, PDF Görüntüleyici, Kartvizit Tarayıcı, Görselden Metin, PDF İmzala ve Doldur, Özgeçmiş Oluşturucu
 • Ses ve Dil: Ses Kaydedici, Çevrimdışı Çeviri, Sesten Yazıya Not

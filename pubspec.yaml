@@ -1,5 +1,5 @@
 name: merkez_verimlilik
-description: "Verimlilik merkez uygulaması: 36 çevrimdışı uygulama. Android, iOS ve Web."
+description: "Verimlilik merkez uygulaması: 37 çevrimdışı uygulama. Android, iOS ve Web."
 publish_to: none
 version: 1.0.0+1
 
@@ -18,7 +18,7 @@ dependencies:
   verimlilik_motoru:
     git:
       url: https://github.com/taktemurr-ops/verimlilik-motoru
-      ref: 69a1fe247dc00a9def811ff79b864fb086bf5ea0
+      ref: 686a5b4450c87e32035279d55e141efd3e10b5f8
   # Merkezdeki uygulamalar (her biri kendi deposunda)
   uyg_not_defteri:
     git:
@@ -164,6 +164,11 @@ dependencies:
     git:
       url: https://github.com/taktemurr-ops/uyg-ozgecmis-olusturucu
       ref: 532bc878eca1eb8b2dbcf39612df36d936c997eb
+  # Depo henüz açılmadı (ek6_requests.txt); açılınca ince depo itilip SHA'ya sabitlenecek.
+  uyg_aile_panosu:
+    git:
+      url: https://github.com/taktemurr-ops/uyg-aile-panosu
+      ref: main
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -181,7 +186,7 @@ dependency_overrides:
   verimlilik_motoru:
     git:
       url: https://github.com/taktemurr-ops/verimlilik-motoru
-      ref: 69a1fe247dc00a9def811ff79b864fb086bf5ea0
+      ref: 686a5b4450c87e32035279d55e141efd3e10b5f8
 
 dev_dependencies:
   flutter_test:
