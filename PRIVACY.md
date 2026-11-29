@@ -3,12 +3,14 @@
 _Son güncelleme / Last updated: 2026-11-29_
 
 ## Türkçe
-- Uygulamalar internet olmadan çalışır. Notlar, görevler, kayıtlar, çizimler, belgeler ve ayarlar yalnızca **cihazınızda** saklanır; sunucumuz yoktur.
+- Uygulamalar internet olmadan çalışır. Notlar, görevler, kayıtlar, çizimler, belgeler ve ayarlar yalnızca **cihazınızda** saklanır. Tek istisna, sizin açıkça başlattığınız Aile Panosu paylaşımıdır (aşağıda).
 - Hesap, ad, e-posta veya kişi listesi **istemeyiz ve toplamayız**. Kartvizit tarayıcı rehberinize erişmez; vCard'ı siz paylaşırsınız.
 - **Kamera** yalnızca belge, kartvizit, görselden metin ve QR etiket tarama sırasında kullanılır. Metin tanıma (Google ML Kit) cihazda yapılır; görüntü yüklenmez.
 - **Mikrofon** yalnızca siz ses kaydı ya da dikte başlattığınızda kullanılır. Ses kayıtları cihazda kalır.
 - **Sesten yazıya**, telefonunuzun sistem konuşma tanıma hizmetini kullanır. "Yalnızca cihazda" ayarı (varsayılan açık) kapatılırsa bu hizmet sesi işlemek için internete gönderebilir; bu, telefonunuzun üreticisinin/işletim sisteminin politikasına tabidir.
 - **Çevrimdışı çeviri**, onayınızla dil paketlerini (yaklaşık 30 MB) Google ML Kit üzerinden bir kez indirir; çevrilen metin cihazdan çıkmaz.
+- **Fiş okuma**: fiş fotoğrafındaki metin cihazda (Google ML Kit) okunur; mağaza, tarih, tutar ve KDV tahmini yalnızca formu doldurmak içindir, fotoğraf saklanmaz ve yüklenmez.
+- **Aile Panosu** varsayılan olarak yalnızca cihazdadır. "Aileyle paylaş" ya da "Davet koduyla katıl"ı seçip onaylarsanız, liste maddeleri, işaretler ve yazdığınız (isteğe bağlı) ad Google Firebase (Cloud Firestore) sunucusunda saklanır ve yalnızca davet kodunu bilenler görür; oturum anonimdir, e-posta veya telefon istenmez. Panodan ayrılabilir, sahibiyseniz panoyu sunucudan tamamen silebilirsiniz.
 - **Pano geçmişi** panoyu arka planda okumaz; yalnızca "Panodan yapıştır"a bastığınızda okur.
 - **Bildirimler** yalnızca hatırlatıcı ve odak zamanlayıcısı için kullanılır.
 - Fatura/fiş ve fatura-teklif uygulamaları bilgilendirme amaçlıdır; resmî e-Fatura, muhasebe kaydı veya mali danışmanlık değildir.
@@ -18,12 +20,14 @@ _Son güncelleme / Last updated: 2026-11-29_
 - Kumar, şans oyunu veya 18+ içerik yoktur.
 
 ## English
-- The apps work offline. Notes, tasks, recordings, drawings, documents and settings are stored **only on your device**; we run no server.
+- The apps work offline. Notes, tasks, recordings, drawings, documents and settings are stored **only on your device**. The only exception is Family Board sharing, which you start yourself (below).
 - We do **not** ask for or collect accounts, names, e-mail or contacts. The business card scanner never reads your contacts; you share the vCard yourself.
 - The **camera** is used only while scanning documents, business cards, text or QR labels. Text recognition (Google ML Kit) runs on the device; images are not uploaded.
 - The **microphone** is used only when you start a recording or dictation. Recordings stay on the device.
 - **Voice to text** uses your phone's system speech service. If "on device only" (on by default) is turned off, that service may send audio over the internet for processing, under your phone maker's/OS policy.
 - The **offline translator** downloads language packs (about 30 MB) once via Google ML Kit, with your consent; translated text never leaves the device.
+- **Receipt reading**: the text on a receipt photo is read on the device (Google ML Kit); the shop, date, amount and VAT guess only fills in the form, and the photo is neither kept nor uploaded.
+- **Family Board** is device-only by default. If you choose "Share with family" or "Join with invite code" and agree, list items, check marks and the (optional) name you enter are stored on Google Firebase (Cloud Firestore) and visible only to people with the invite code; sign-in is anonymous, no e-mail or phone number is asked. You can leave the board, and as its owner delete it from the server entirely.
 - **Clipboard history** never reads the clipboard in the background; it reads it only when you tap "Paste from clipboard".
 - **Notifications** are used only for reminders and the focus timer.
 - The receipt and invoice/quote apps are for information only; they are not an official e-invoice, bookkeeping record or financial advice.

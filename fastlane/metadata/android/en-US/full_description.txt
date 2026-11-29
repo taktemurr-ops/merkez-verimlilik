@@ -1,7 +1,7 @@
-Productivity gathers 36 apps for notes, tasks and paperwork: a notebook and mind maps, to-dos and a kanban board, a focus timer and shift planner, a document scanner, PDF signing and image-to-text, a voice recorder and offline translation, a password vault and verification codes. Works without internet.
+Productivity gathers 37 apps for notes, tasks and paperwork: a notebook and mind maps, to-dos and a kanban board, a focus timer and shift planner, a document scanner, PDF signing and image-to-text, a voice recorder and offline translation, a password vault and verification codes. Works without internet.
 
 • Notes & Writing: Notepad, Sketchbook, Mind Map, Text Tools, Planner & Journal, Clipboard History
-• Tasks & Habits: To-Do List, Habit Tracker, Checklist & Shopping List, Reminders, Kanban Board, Homework Planner, Goals & OKR Tracker
+• Tasks & Habits: To-Do List, Habit Tracker, Checklist & Shopping List, Reminders, Kanban Board, Homework Planner, Goals & OKR Tracker, Family Board
 • Time & Planning: Focus Timer, Time Tracker, Class Timetable, Shift Planner, Presentation Timer & Teleprompter, Project Timeline, Focus Lock
 • Documents & Scanning: Document Scanner, PDF Viewer, Business Card Scanner, Image to Text, PDF Sign & Fill, Resume Builder
 • Voice & Language: Voice Recorder, Offline Translator, Voice to Text Notes

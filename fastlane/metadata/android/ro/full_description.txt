@@ -1,7 +1,7 @@
-36 aplicații simple, offline, pentru notițe, sarcini, timp și documente.
+37 aplicații simple, offline, pentru notițe, sarcini, timp și documente.
 
 • Notițe și scris: Carnet de notițe, Caiet de schițe, Hartă mentală, Instrumente text, Agendă și jurnal, Istoric clipboard
-• Sarcini și obiceiuri: Listă de sarcini, Monitor de obiceiuri, Listă de verificare și cumpărături, Mementouri, Panou Kanban, Planificator de teme, Obiective și OKR
+• Sarcini și obiceiuri: Listă de sarcini, Monitor de obiceiuri, Listă de verificare și cumpărături, Mementouri, Panou Kanban, Planificator de teme, Obiective și OKR, Panou de familie
 • Timp și planificare: Cronometru de concentrare, Pontaj, Orar, Planificator de ture, Cronometru de prezentare și teleprompter, Cronologie proiect, Blocare pentru concentrare
 • Documente și scanare: Scanner de documente, Vizualizator PDF, Scanner cărți de vizită, Imagine în text, Semnează și completează PDF, Creator de CV
 • Voce și limbă: Reportofon, Traducător offline, Notițe vocale în text
