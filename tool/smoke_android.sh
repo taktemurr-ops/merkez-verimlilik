@@ -217,7 +217,13 @@ if [ -f "$ITEST_APK" ] && [ "${SMOKE_ITEST:-1}" = 1 ]; then
     [ $((i % 3)) = 1 ] && shot "gezinti-$i"
     T 60 adb logcat -d -s flutter:I > "smoke/$NAME-itest.txt" 2>/dev/null || true
     if grep -qE "DEVICE_SMOKE_(OK|FAIL)" "smoke/$NAME-itest.txt"; then done_=1; break; fi
-    if [ -z "$(alive)" ]; then break; fi
+    if [ -z "$(alive)" ]; then
+      echo "--- test uygulaması durdu: logcat (süreç ölümü / yerel çökme) ---"
+      T 60 adb logcat -d > "smoke/$NAME-itest-full.txt" 2>/dev/null || true
+      grep -nE "Fatal signal|\*\*\* \*\*\*|backtrace:|#[0-9]+ pc|Process $PKG|has died|am_proc_died|am_kill|Force stopping|lowmemorykiller|Kill '|ActivityManager: Killing|Exception|E/flutter|I/flutter|DEVICE_SMOKE|Instrumentation|AndroidRuntime" "smoke/$NAME-itest-full.txt" | grep -iE "$PKG|flutter|Fatal|pc |backtrace|lowmemory|AndroidRuntime|Instrument|DEVICE_SMOKE" | tail -150
+      T 30 adb shell ls -l /data/tombstones 2>/dev/null | tail -3 || true
+      break
+    fi
     device_ok || infra "on-device test"
   done
   shot gezinti-son
