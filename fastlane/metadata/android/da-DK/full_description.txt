@@ -1,7 +1,7 @@
-36 rolige offline-apps til noter, opgaver, tid og dokumenter.
+37 rolige offline-apps til noter, opgaver, tid og dokumenter.
 
 • Noter og skrivning: Notesblok, Skitsebog, Tankekort, Tekstværktøjer, Kalender & dagbog, Udklipshistorik
-• Opgaver og vaner: Huskeliste, Vanetracker, Tjekliste & indkøbsliste, Påmindelser, Kanbantavle, Lektieplanlægger, Mål og OKR
+• Opgaver og vaner: Huskeliste, Vanetracker, Tjekliste & indkøbsliste, Påmindelser, Kanbantavle, Lektieplanlægger, Mål og OKR, Familietavle
 • Tid og planlægning: Fokustimer, Tidsregistrering, Skema, Vagtplanlægger, Præsentationstimer & teleprompter, Projekttidslinje, Fokuslås
 • Dokumenter og scanning: Dokumentscanner, PDF-fremviser, Visitkortscanner, Billede til tekst, Underskriv og udfyld PDF, CV-bygger
 • Stemme og sprog: Lydoptager, Offline-oversætter, Tale til tekst-noter

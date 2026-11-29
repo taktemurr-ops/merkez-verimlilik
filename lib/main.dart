@@ -1,6 +1,7 @@
 import 'package:verimlilik_motoru/verimlilik_motoru.dart';
 import 'package:flutter/material.dart';
 import 'package:studio_core/apps/apps.dart';
+import 'package:uyg_aile_panosu/uyg_aile_panosu.dart';
 import 'package:uyg_ajanda_ve_gunluk/uyg_ajanda_ve_gunluk.dart';
 import 'package:uyg_aliskanlik_takibi/uyg_aliskanlik_takibi.dart';
 import 'package:uyg_belge_tarayici/uyg_belge_tarayici.dart';
@@ -39,7 +40,7 @@ import 'package:uyg_zaman_takibi/uyg_zaman_takibi.dart';
 import 'package:uyg_zihin_haritasi/uyg_zihin_haritasi.dart';
 import 'store_flavor.dart';
 
-/// Verimlilik: 36 sade, çevrimdışı uygulama tek merkezde. Her uygulamanın
+/// Verimlilik: 37 sade, çevrimdışı uygulama tek merkezde. Her uygulamanın
 /// verisi ayrı saklanır; reklam yalnızca bir uygulamadan çıkarken ve en az
 /// 3 dakika arayla gösterilir, bir işin ortasında asla.
 final hubConfig = AppHubConfig(
@@ -86,6 +87,7 @@ final hubConfig = AppHubConfig(
     pdfImzaVeFormTool,
     odakKilidiTool,
     ozgecmisOlusturucuTool,
+    ailePanosuTool,
   ],
   featured: verFeatured,
   // Masaüstü sürümünde gizli (kamera, ML Kit, sensör; bkz. ship/MASAUSTU_WEB.md).

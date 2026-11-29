@@ -263,7 +263,7 @@ def ios():
         )
         extra = ""
         for key, text in (
-            ("NSCameraUsageDescription", "Kamera yalnızca belge, kartvizit, görselden metin ve QR etiket tarama sırasında kullanılır; görüntü cihazdan çıkmaz. / The camera is used only while scanning documents, business cards, text or QR labels; images stay on the device."),
+            ("NSCameraUsageDescription", "Kamera yalnızca belge, fiş, kartvizit, görselden metin ve QR etiket tarama sırasında kullanılır; görüntü cihazdan çıkmaz. / The camera is used only while scanning documents, receipts, business cards, text or QR labels; images stay on the device."),
             ("NSPhotoLibraryUsageDescription", "Galeriden yalnızca sizin seçtiğiniz fotoğraf taranmak için açılır. / Only the photo you pick is opened for scanning."),
             ("NSMicrophoneUsageDescription", "Mikrofon yalnızca ses kaydı ya da dikte başlattığınızda kullanılır. / The microphone is used only when you start a recording or dictation."),
             ("NSFaceIDUsageDescription", "Face ID yalnızca Şifre Kasası'nı sizin açtığınız biyometrik kilitle açmak için kullanılır. / Face ID is used only to unlock the Password Vault if you turn on biometric unlock."),
