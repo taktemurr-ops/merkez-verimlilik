@@ -21,6 +21,7 @@ import 'package:studio_core/core/strings.dart';
 import 'layout_check.dart';
 
 import 'dart:io' as ssio;
+import 'dart:typed_data' as sstd;
 import 'dart:ui' as ssui;
 import 'package:flutter/rendering.dart' as ssr;
 import 'package:flutter/services.dart' as sssv;
@@ -79,7 +80,17 @@ Future<void> _guarded(String screen, Future<void> Function() body) async {
 
 final List<String> _ssLog = [];
 
+Future<void> _ssSettle(WidgetTester tester) async {
+  for (var r = 0; r < 3; r++) {
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 700)));
+    for (var i = 0; i < 5; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+  }
+}
+
 Future<void> _ssShoot(WidgetTester tester, String name) async {
+  await _ssSettle(tester);
   for (var i = 0; i < 10; i++) {
     await tester.pump(const Duration(milliseconds: 100));
   }
@@ -98,7 +109,7 @@ Future<void> _ssShoot(WidgetTester tester, String name) async {
   _ssLog.add('OK $name');
 }
 
-Future<void> _ssScrolls(WidgetTester tester) async {
+Future<void> _ssScrolls(WidgetTester tester, {String prefix = 'kaydir'}) async {
   for (var k = 1; k <= 3; k++) {
     final sc = find.byType(Scrollable);
     if (sc.evaluate().isEmpty) break;
@@ -108,7 +119,26 @@ Future<void> _ssScrolls(WidgetTester tester) async {
       _ssLog.add('KAYDIRMA $k: $e');
     }
     await tester.pump(const Duration(milliseconds: 600));
-    await _ssShoot(tester, 'kaydir$k');
+    await _ssShoot(tester, '$prefix$k');
+  }
+}
+
+Future<void> _ssFonts() async {
+  // Yazı tipi belirtilmeyen metinler (ör. seçim çipleri) testte kutu çizilmesin.
+  try {
+    final artifacts = ssio.File(ssio.Platform.resolvedExecutable).parent.parent.parent;
+    final mf = ssio.Directory('${artifacts.path}/material_fonts');
+    if (!mf.existsSync()) return;
+    final files = mf.listSync().whereType<ssio.File>().where((f) => f.path.contains('Roboto-') && f.path.endsWith('.ttf'));
+    for (final fam in ['FlutterTest', 'Ahem']) {
+      final l = sssv.FontLoader(fam);
+      for (final f in files) {
+        l.addFont(Future.value(sstd.ByteData.sublistView(f.readAsBytesSync())));
+      }
+      await l.load();
+    }
+  } catch (e) {
+    _ssLog.add('yazı tipi: $e');
   }
 }
 
@@ -123,6 +153,7 @@ void main() {
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
     await loadRealFonts();
+    await _ssFonts();
     _ssMocks();
   });
   tearDownAll(() {
