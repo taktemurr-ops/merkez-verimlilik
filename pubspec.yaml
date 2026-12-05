@@ -13,161 +13,161 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9b9e4186ed9b10d1b4ffd7b7deeec5376b304b34
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   # Uygulamaların ortak motoru
   verimlilik_motoru:
     git:
       url: https://github.com/taktemurr-ops/verimlilik-motoru
-      ref: 1794da01d87c840378daed94feae36071a493bc4
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   # Merkezdeki uygulamalar (her biri kendi deposunda)
   uyg_not_defteri:
     git:
       url: https://github.com/taktemurr-ops/uyg-not-defteri
-      ref: 02a78853aeb84305e6a742bf033d21c5dd19f4a6
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_yapilacaklar_listesi:
     git:
       url: https://github.com/taktemurr-ops/uyg-yapilacaklar-listesi
-      ref: 887cc967685c356bfa0a1c5ff63680b86b5fff13
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_aliskanlik_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-aliskanlik-takibi
-      ref: 63ad6cc77d0aa7fb7fee319e8226e0881263397f
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_pomodoro:
     git:
       url: https://github.com/taktemurr-ops/uyg-pomodoro
-      ref: ea01346b062b8cd5dbfbdf5416a23a9f5abb5af8
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kontrol_ve_alisveris_listesi:
     git:
       url: https://github.com/taktemurr-ops/uyg-kontrol-ve-alisveris-listesi
-      ref: 02ffc60109aabb83680d8165844d4fc2ce040844
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ses_kaydedici:
     git:
       url: https://github.com/taktemurr-ops/uyg-ses-kaydedici
-      ref: aad20dc9ec261d82833882de2c508135c792944e
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_belge_tarayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-belge-tarayici
-      ref: 3d7e44e1d41bc5ac80dd7c9a2e122d9c1ad32d61
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_pdf_goruntuleyici:
     git:
       url: https://github.com/taktemurr-ops/uyg-pdf-goruntuleyici
-      ref: 87a93e86d9bd1d47c5d9a3e16dce7dd97cb15b48
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_hatirlatici:
     git:
       url: https://github.com/taktemurr-ops/uyg-hatirlatici
-      ref: 8843059d0d79c55c1c0f4cacfe57af36d0e058bb
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_cizim_defteri:
     git:
       url: https://github.com/taktemurr-ops/uyg-cizim-defteri
-      ref: aeeb759ce1faa16c6186b18e59414f0052478b3d
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_zihin_haritasi:
     git:
       url: https://github.com/taktemurr-ops/uyg-zihin-haritasi
-      ref: 66214abf78fd7287bf97ad90edb996f22f4bba54
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_metin_araclari:
     git:
       url: https://github.com/taktemurr-ops/uyg-metin-araclari
-      ref: 7f68dec999a4c370acec75037610d863fece2d42
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ajanda_ve_gunluk:
     git:
       url: https://github.com/taktemurr-ops/uyg-ajanda-ve-gunluk
-      ref: 02ec62260ea5514ef36df50cf75053f36705c0eb
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_fatura_fis_takip:
     git:
       url: https://github.com/taktemurr-ops/uyg-fatura-fis-takip
-      ref: e30573107ff4e6d97494b30cef9095dbf86c8c65
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kanban_panosu:
     git:
       url: https://github.com/taktemurr-ops/uyg-kanban-panosu
-      ref: 731ddaabe954f1657382b21b029a253cccf4f789
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_zaman_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-zaman-takibi
-      ref: ac7832fd7887f2bb7a0c655db504de91280243e1
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_fatura_ve_teklif_hazirlayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-fatura-ve-teklif-hazirlayici
-      ref: f37f971f7ecab8ca020891d3d4ab98cfebf32d79
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kartvizit_tarayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-kartvizit-tarayici
-      ref: 46074a4073a21253183f2963450802a176e1120c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_gorselden_metin:
     git:
       url: https://github.com/taktemurr-ops/uyg-gorselden-metin
-      ref: dd983fb2b4b32a676a66a5af8528c61fe5e56ff0
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_cevrimdisi_ceviri:
     git:
       url: https://github.com/taktemurr-ops/uyg-cevrimdisi-ceviri
-      ref: 88ef6e7a1e4c4f93558713957c5b687c14483c3f
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_sesten_yaziya_not:
     git:
       url: https://github.com/taktemurr-ops/uyg-sesten-yaziya-not
-      ref: fb59519571a9ef2aae3b9700f42b861641d5be36
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_okuma_listesi:
     git:
       url: https://github.com/taktemurr-ops/uyg-okuma-listesi
-      ref: 7f316eddaf2be344d32d9d78b42aceef0d653b4f
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_film_ve_dizi_izleme_listesi:
     git:
       url: https://github.com/taktemurr-ops/uyg-film-ve-dizi-izleme-listesi
-      ref: aa903b6b995357e2482a38b9e7719f4bacddebad
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ders_programi:
     git:
       url: https://github.com/taktemurr-ops/uyg-ders-programi
-      ref: 725696f0a868306fecfba08bc5457e0265d51d51
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_odev_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-odev-takibi
-      ref: e8fab226ba80e3e1af0a3bb89de325458c25c62c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_vardiya_planlayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-vardiya-planlayici
-      ref: cd4388fbc1f90ad94ffd2a90d1aa4b7ddc842c7c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_sunum_zamanlayici_ve_teleprompter:
     git:
       url: https://github.com/taktemurr-ops/uyg-sunum-zamanlayici-ve-teleprompter
-      ref: 0053d778e5597314c5b3a2acfe8da0e12d5b8bf0
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_pano_gecmisi:
     git:
       url: https://github.com/taktemurr-ops/uyg-pano-gecmisi
-      ref: 563d0b7d6d44745d5d80fe2595ebf3abdd608ee2
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_etiket_ve_envanter:
     git:
       url: https://github.com/taktemurr-ops/uyg-etiket-ve-envanter
-      ref: 9d83a62d9a209f74764d42d588bf038bc8bb4b9c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_sifre_kasasi:
     git:
       url: https://github.com/taktemurr-ops/uyg-sifre-kasasi
-      ref: b658a5e3a75b6bfb5a76625a23f6f51fb5697d1a
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_hedef_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-hedef-takibi
-      ref: eda3e22b53b8694133f3c053b29abf71edc79e91
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_proje_zaman_cizelgesi:
     git:
       url: https://github.com/taktemurr-ops/uyg-proje-zaman-cizelgesi
-      ref: c7403b5ff01ace59ffc55a089619abb3fc071690
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_dogrulama_kodlari:
     git:
       url: https://github.com/taktemurr-ops/uyg-dogrulama-kodlari
-      ref: df7c6347a68f150a4296cc64702bfe7a386eccdc
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_pdf_imza_ve_form:
     git:
       url: https://github.com/taktemurr-ops/uyg-pdf-imza-ve-form
-      ref: fe0118dbdc66e6f6d3fb284822d2be343ed785aa
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_odak_kilidi:
     git:
       url: https://github.com/taktemurr-ops/uyg-odak-kilidi
-      ref: 92c750269a0634b90483d3a4c090c2b42bf3d88a
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_ozgecmis_olusturucu:
     git:
       url: https://github.com/taktemurr-ops/uyg-ozgecmis-olusturucu
-      ref: 532bc878eca1eb8b2dbcf39612df36d936c997eb
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_aile_panosu:
     git:
       url: https://github.com/taktemurr-ops/uyg-aile-panosu
-      ref: 304116648708beedd9d1e9ca0d41938acd248cf5
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -181,11 +181,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9b9e4186ed9b10d1b4ffd7b7deeec5376b304b34
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   verimlilik_motoru:
     git:
       url: https://github.com/taktemurr-ops/verimlilik-motoru
-      ref: 1794da01d87c840378daed94feae36071a493bc4
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
 
 dev_dependencies:
   flutter_test:
