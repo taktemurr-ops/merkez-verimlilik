@@ -63,6 +63,7 @@ void main() {
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
     await loadRealFonts();
+    await _lf('RdFira', <String>['assets/fonts/FiraSans-Regular.ttf', 'assets/fonts/FiraSans-Medium.ttf', 'assets/fonts/FiraSans-SemiBold.ttf', 'assets/fonts/FiraSans-Bold.ttf', 'assets/fonts/FiraSans-BoldItalic.ttf', 'assets/fonts/FiraSans-ExtraBold.ttf', 'assets/fonts/FiraSans-ExtraBoldItalic.ttf', 'assets/fonts/FiraSans-Black.ttf', 'assets/fonts/FiraSans-BlackItalic.ttf']);
     await _loadFira();
     for (final ch in ['xyz.luan/audioplayers', 'xyz.luan/audioplayers.global']) {
       TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
@@ -169,4 +170,12 @@ void main() {
       tester.takeException();
     }
   }, timeout: const Timeout(Duration(minutes: 8)));
+}
+
+Future<void> _lf(String family, List<String> files) async {
+  final l = FontLoader(family);
+  for (final f in files) {
+    l.addFont(Future.value(ByteData.sublistView(File(f).readAsBytesSync())));
+  }
+  await l.load();
 }
