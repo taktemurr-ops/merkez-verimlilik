@@ -41,6 +41,11 @@ Future<void> _loadFira() async {
 final _key = GlobalKey();
 
 Future<void> _shot(WidgetTester tester, String name) async {
+  // Görsellerin çözülmesi için gerçek zamanda bekle (geçici karşılaştırma dalı).
+  for (var j = 0; j < 3; j++) {
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 700)));
+    await tester.pump(const Duration(milliseconds: 50));
+  }
   for (var i = 0; i < 8; i++) {
     await tester.pump(const Duration(milliseconds: 150));
   }
