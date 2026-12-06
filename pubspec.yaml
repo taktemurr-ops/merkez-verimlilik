@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: e39c081ee5f2f30fcac4eae72504f3f1ac15813c
+      ref: 0ec9916ab81842c4803c2b0673d1c49d9be24cbd
   # Uygulamaların ortak motoru
   verimlilik_motoru:
     git:
@@ -181,7 +181,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: e39c081ee5f2f30fcac4eae72504f3f1ac15813c
+      ref: 0ec9916ab81842c4803c2b0673d1c49d9be24cbd
   verimlilik_motoru:
     git:
       url: https://github.com/taktemurr-ops/verimlilik-motoru
