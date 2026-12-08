@@ -59,9 +59,13 @@ void main() {
     TestWidgetsFlutterBinding.ensureInitialized();
     await loadRealFonts();
     await _loadFira();
-    for (final ch in ['xyz.luan/audioplayers', 'xyz.luan/audioplayers.global']) {
-      TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
-          .setMockMethodCallHandler(MethodChannel(ch), (call) async => null);
+    final m = TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+    for (final ch in ['xyz.luan/audioplayers', 'xyz.luan/audioplayers.global', 'com.llfbandit.record/messages']) {
+      m.setMockMethodCallHandler(MethodChannel(ch), (call) async => null);
+    }
+    // Olay akışları (ses çalar olayları) test ortamında boş akış döner.
+    for (final ch in ['xyz.luan/audioplayers.global/events']) {
+      m.setMockStreamHandler(EventChannel(ch), MockStreamHandler.inline(onListen: (args, sink) {}));
     }
   });
 
